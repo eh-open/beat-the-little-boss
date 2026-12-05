@@ -6,7 +6,7 @@
 
 ## 下载
 
-从 [GitHub Releases](https://github.com/eh-tools/beat-the-little-boss/releases) 下载 Windows 便携版，解压后直接运行 `DesktopPet.exe`。
+从 [GitHub Releases](https://github.com/eh-open/beat-the-little-boss/releases) 下载 Windows 便携版，解压后直接运行 `DesktopPet.exe`。
 
 ## 运行
 
@@ -69,7 +69,7 @@
 
 - 实施规格：`docs/desktop-pet/spec.md`
 - 任务与进度：`docs/desktop-pet/plan.md`、`docs/desktop-pet/progress.md`
-- 任务追踪：GitHub Issues（https://github.com/eh-tools/beat-the-little-boss/issues）
+- 任务追踪：GitHub Issues（https://github.com/eh-open/beat-the-little-boss/issues）
 - 领域术语：`CONTEXT.md`
 - 架构决策：`docs/adr/`
 - 发布流程与说明模板：`docs/agents/release.md`

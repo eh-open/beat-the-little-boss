@@ -1,10 +1,10 @@
 # Issue tracker: GitHub Issues
 
-本项目的任务、规格与讨论统一走 GitHub Issues，仓库为 `eh-tools/beat-the-little-boss`。不再使用本地 Markdown 任务文件；本地 `.scratch/` 仅存放调试产物与实施报告，不承载任务与规格。
+本项目的任务、规格与讨论统一走 GitHub Issues，仓库为 `eh-open/beat-the-little-boss`。不再使用本地 Markdown 任务文件；本地 `.scratch/` 仅存放调试产物与实施报告，不承载任务与规格。
 
 ## Conventions
 
-- 每条任务一个 issue：`gh issue create --repo eh-tools/beat-the-little-boss`。
+- 每条任务一个 issue：`gh issue create --repo eh-open/beat-the-little-boss`。
 - 分流状态用标签记录，不写正文；标签定义见 `triage-labels.md`。
 - 评论与讨论追加为 issue 评论（`gh issue comment`），不另建 issue 承载讨论。
 - 完成的任务关闭 issue（`gh issue close`）；正文保留原始规格与验收标准，不因完成而改写。
@@ -14,7 +14,7 @@
 ## When a skill says "publish to the issue tracker"
 
 ```bash
-gh issue create --repo eh-tools/beat-the-little-boss --title "<标题>" --body-file <正文文件> --label <分流标签>
+gh issue create --repo eh-open/beat-the-little-boss --title "<标题>" --body-file <正文文件> --label <分流标签>
 ```
 
 `to-spec` 发布规格时使用 `ready-for-agent`；其他任务按其实际分流状态设置。正文超过约 100 行时，先把规格提交为 `docs/<feature>/spec.md`，issue 正文只留摘要与链接。
@@ -22,7 +22,7 @@ gh issue create --repo eh-tools/beat-the-little-boss --title "<标题>" --body-f
 ## When a skill says "fetch the relevant ticket"
 
 ```bash
-gh issue view <编号> --repo eh-tools/beat-the-little-boss --comments
+gh issue view <编号> --repo eh-open/beat-the-little-boss --comments
 ```
 
 用户只给编号时直接读取；编号在多个仓库重复且无法从上下文确定时，先确认仓库。

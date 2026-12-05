@@ -17,10 +17,10 @@
 
 ## Tasks
 
-- [x] 01 Gameplay and local data: `src/pet_session.gd`, `src/pet_data.gd`, `src/bubble_clock.gd`, `tests/test_core.gd`. See [#4](https://github.com/eh-tools/beat-the-little-boss/issues/4).
-- [x] 02 Original presentation: `src/pet_view.gd`, `assets/`, asset generation tools. See [#5](https://github.com/eh-tools/beat-the-little-boss/issues/5).
-- [x] 03 Desktop integration: `project.godot`, `src/main.gd`, `src/settings_window.gd`, `src/audio.gd`, `src/main.tscn`. See [#6](https://github.com/eh-tools/beat-the-little-boss/issues/6).
-- [x] 04 Tests, visual verification and Windows export: `tests/test_app.gd`, `export_presets.cfg`, `tools/build.ps1`, `README.md`, `docs/qa/2026-09-16.md`. See [#7](https://github.com/eh-tools/beat-the-little-boss/issues/7).
+- [x] 01 Gameplay and local data: `src/pet_session.gd`, `src/pet_data.gd`, `src/bubble_clock.gd`, `tests/test_core.gd`. See [#4](https://github.com/eh-open/beat-the-little-boss/issues/4).
+- [x] 02 Original presentation: `src/pet_view.gd`, `assets/`, asset generation tools. See [#5](https://github.com/eh-open/beat-the-little-boss/issues/5).
+- [x] 03 Desktop integration: `project.godot`, `src/main.gd`, `src/settings_window.gd`, `src/audio.gd`, `src/main.tscn`. See [#6](https://github.com/eh-open/beat-the-little-boss/issues/6).
+- [x] 04 Tests, visual verification and Windows export: `tests/test_app.gd`, `export_presets.cfg`, `tools/build.ps1`, `README.md`, `docs/qa/2026-09-16.md`. See [#7](https://github.com/eh-open/beat-the-little-boss/issues/7).
 
 ## Verification commands
 
@@ -35,8 +35,8 @@ Tests must report assertions and return nonzero on failure. Rendering captures u
 
 ## User follow-up
 
-- [x] 05 Head/collar attachment and glove hooks: [#8](https://github.com/eh-tools/beat-the-little-boss/issues/8). Delivered 0.1.1 with failing-before/passing-after regressions, rendered contact sheet and clean-extraction startup verification.
-- [x] 06 Refine chin injury and restore after kneeling: [#9](https://github.com/eh-tools/beat-the-little-boss/issues/9). Delivered 0.1.2 with a local jaw bruise, independent five-second terminal recovery and clean-extraction verification.
-- [x] 07 Repair coffee sip layering and bubble anchor: [#10](https://github.com/eh-tools/beat-the-little-boss/issues/10). Delivered 0.1.3 with mouth-level cup motion, foreground sip layer and a visible-head speech anchor.
-- [x] 08 Anchor the cigarette at the male leader's mouth: [#11](https://github.com/eh-tools/beat-the-little-boss/issues/11). Delivered 0.1.4 with role-specific idle prop parenting and smoke origin verification.
-- [x] 09 Remove startup flashes: [#12](https://github.com/eh-tools/beat-the-little-boss/issues/12). Delivered 0.1.5 with a transparent staged startup window, no boot image and no onboarding bubble.
+- [x] 05 Head/collar attachment and glove hooks: [#8](https://github.com/eh-open/beat-the-little-boss/issues/8). Delivered 0.1.1 with failing-before/passing-after regressions, rendered contact sheet and clean-extraction startup verification.
+- [x] 06 Refine chin injury and restore after kneeling: [#9](https://github.com/eh-open/beat-the-little-boss/issues/9). Delivered 0.1.2 with a local jaw bruise, independent five-second terminal recovery and clean-extraction verification.
+- [x] 07 Repair coffee sip layering and bubble anchor: [#10](https://github.com/eh-open/beat-the-little-boss/issues/10). Delivered 0.1.3 with mouth-level cup motion, foreground sip layer and a visible-head speech anchor.
+- [x] 08 Anchor the cigarette at the male leader's mouth: [#11](https://github.com/eh-open/beat-the-little-boss/issues/11). Delivered 0.1.4 with role-specific idle prop parenting and smoke origin verification.
+- [x] 09 Remove startup flashes: [#12](https://github.com/eh-open/beat-the-little-boss/issues/12). Delivered 0.1.5 with a transparent staged startup window, no boot image and no onboarding bubble.

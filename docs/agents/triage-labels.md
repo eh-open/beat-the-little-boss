@@ -1,6 +1,6 @@
 # Triage Labels
 
-本项目保留默认五个分流角色名称，并作为 GitHub 仓库标签使用（`gh label list --repo eh-tools/beat-the-little-boss`）。
+本项目保留默认五个分流角色名称，并作为 GitHub 仓库标签使用（`gh label list --repo eh-open/beat-the-little-boss`）。
 
 | 技能中的角色 | 本项目标签 | 含义 |
 | --- | --- | --- |

@@ -9,7 +9,7 @@
 
 ### Issue tracker
 
-本项目使用 GitHub Issues 管理任务与规格，仓库为 `eh-tools/beat-the-little-boss`。具体规则见 `docs/agents/issue-tracker.md`。本地 `.scratch/` 只放调试产物与实施报告。
+本项目使用 GitHub Issues 管理任务与规格，仓库为 `eh-open/beat-the-little-boss`。具体规则见 `docs/agents/issue-tracker.md`。本地 `.scratch/` 只放调试产物与实施报告。
 
 ### Triage labels
 
